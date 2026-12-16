@@ -10,7 +10,5 @@ dist/
 *.mp4
 /review/
 /models/
-/public/models/cast/
-/public/models/Picker.glb
 /public/models/Chestnut.glb
 /public/audio/intallaga-solitude.mp3

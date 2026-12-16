@@ -297,7 +297,6 @@ export function mountHorse(scene: T.Object3D) {
         ["B_L_", 1],
         ["B_R_", -1],
       ] as const) {
-        if (!person.getObjectByName("Bone_hair_" + strand + "01")) continue;
         const start = person
           .getObjectByName("Bone_hair_" + strand + "01")!
           .getWorldPosition(new V());

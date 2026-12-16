@@ -22,12 +22,14 @@ try {
   server = await preview({preview: {host: '127.0.0.1', port: 0}})
   const page = await browser.newPage()
   const errors = []
+  const loaded = new Set()
   page.on('pageerror', e => errors.push(e.message))
   page.on('response', r => {
+    if (r.ok()) loaded.add(new URL(r.url()).pathname)
     if (r.status() >= 400) errors.push(r.url())
   })
   page.on('console', m => {
-    if (m.type() === 'error') errors.push(m.text().slice(0, 300))
+    if (m.type() === 'error' || m.text().includes('Cast unavailable')) errors.push(m.text().slice(0, 300))
   })
   for (const [query, mode] of routes) {
     await page.goto(server.resolvedUrls.local[0] + (query ? '?explore=' + query : ''))
@@ -41,6 +43,9 @@ try {
     }
     assert.deepEqual(errors, [])
     console.log(mode, query)
+  }
+  for (const path of ['/models/Picker.glb', '/models/cast/crew.glb', '/models/cast/Face.jpg', '/models/cast/Hair_t.jpg']) {
+    assert.ok(loaded.has(path), 'Missing character asset ' + path)
   }
 } finally {
   await browser.close()

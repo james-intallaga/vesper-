@@ -35,7 +35,7 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite. The game assets are included. This edition uses a jointed explorer in a flight suit and folding solar wings. It includes environmental sound effects. The film’s character pack, score and production files are excluded.
+Open the local URL printed by Vite. The game assets are included. The original blonde protagonist, her animated hair, riding outfit and the city’s residents are included. This edition uses folding solar wings and environmental sound effects. The film score and production archives are excluded.
 
 ## Controls
 
