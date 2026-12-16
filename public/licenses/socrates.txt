@@ -1,0 +1,5 @@
+Socrates, Musée Saint-Raymond (Toulouse), inventory Ra 351
+3D scan by Scan The World
+https://commons.wikimedia.org/wiki/File:Scan-the-World-msr-socrates-5.stl
+Wikimedia Commons lists reuse with attribution to Scan The World.
+Vesper edition: centred, scaled, simplified, display mount removed, lower neck reconstructed and converted to glTF, with a bronze finish applied in the scene.

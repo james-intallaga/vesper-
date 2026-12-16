@@ -1,0 +1,8 @@
+Mint CC0 1.0 models and embedded textures
+https://mint.gg/free-3d-models/green-sea-turtle
+https://mint.gg/free-3d-models/manatee
+https://mint.gg/free-3d-models/orca
+https://mint.gg/free-3d-models/bottlenose-dolphin
+https://mint.gg/free-3d-models/humpback-whale
+
+Vesper normalizes the meshes and animates them at runtime.

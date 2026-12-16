@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b111c" />
+    <link rel="icon" href="data:," />
+    <title>Vesper — A private world</title>
+  </head>
+  <body>
+    <main id="stage">
+      <img id="art" alt="" /><canvas
+        id="world"
+        tabindex="0"
+        aria-label="Live Vesper environment"
+      ></canvas>
+    </main>
+    <div id="shade"></div>
+    <header>
+      <button id="brand" title="Return to the meadow">
+        <svg
+          viewBox="0 0 54 42"
+          width="50"
+          height="42"
+          fill="none"
+          stroke="currentColor"
+        >
+          <circle cx="27" cy="21" r="16" stroke-width="1.7" />
+          <ellipse
+            cx="27"
+            cy="21"
+            rx="27"
+            ry="6.4"
+            transform="rotate(-28 27 21)"
+            stroke-width="1.6"
+          />
+          <circle cx="39" cy="10" r="2.8" fill="currentColor" /></svg
+        >VESPER
+      </button>
+      <nav>
+        <button
+          id="audio"
+          aria-label="Toggle sound"
+          aria-pressed="false"
+        >
+          <span class="wave"><i></i><i></i><i></i><i></i><i></i></span
+          ><span id="sound">Sound off</span></button
+        ><button id="full" aria-label="Toggle fullscreen"></button
+        ><button id="help" aria-label="Help and controls">?</button>
+      </nav>
+    </header>
+    <footer>
+      <section id="caption">
+        <div class="kicker">
+          <span id="number"></span><b></b><span id="district"></span>
+        </div>
+        <h1></h1>
+        <div class="actions">
+          <button id="enter">
+            Explore in 3D
+            <svg
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path d="M5 19 19 5M5 5h14v14" />
+            </svg></button
+          ><button id="prev" aria-label="Previous scene"></button
+          ><button id="next" aria-label="Next scene"></button>
+        </div>
+      </section>
+      <div id="thumbs"></div>
+    </footer>
+    <canvas hidden width="384" height="384" id="soundings" aria-label="Yacht route to Harbour Lake"></canvas>
+    <div id="livebar">
+      <button id="back">← Artwork</button><button id="places"></button
+      ><button hidden id="helm">View</button><button hidden id="dive">Dive</button><button hidden id="yacht">Board yacht</button><span hidden id="knots"></span><button id="ride" hidden>Ride</button><button id="city">City</button><button id="rim">Rim view</button
+      ><button id="wings" hidden>Wings</button
+      ><button id="angle" hidden>View</button><button id="cloak">Cloak</button
+      ><button id="manual" hidden>Free flight</button
+      ><button id="tour" hidden>Wheel tour</button><button id="mode">Fly</button
+      ><button id="reset">Reset view</button>
+    </div>
+    <input
+      id="split"
+      type="range"
+      min="0"
+      max="100"
+      value="50"
+      aria-label="Artwork and live 3D split"
+    />
+    <button hidden id="pick">Pick apple · P</button><button hidden id="gate"></button>
+    <div id="instruments">
+      <output id="speed"></output>
+      <div id="spaceControls" hidden>
+        <button id="viewShip" title="V · Change camera">View</button
+        ><button data-hold="KeyE">Rise</button
+        ><button data-hold="KeyQ">Dive</button
+        ><button data-hold="Space">Boost</button><button id="hold">Brake</button
+        ><button id="flightRate" title="Change flight time scale">20×</button>
+      </div>
+      <div id="wingControls" hidden>
+        <button data-hold="KeyE">Rise</button
+        ><button data-hold="KeyQ">Dive</button
+        ><button data-hold="ShiftLeft">Sweep</button>
+      </div>
+      <div id="transferControls" hidden>
+        <button data-pilot="KeyE" title="E · Resume ascent">Climb</button>
+        <button data-pilot="KeyQ" title="Q · Descend">Descend</button>
+        <button data-pilot="Space" title="Space · Boost">Boost</button>
+        <button data-pilot="KeyB" title="B · Hold position">Brake</button>
+      </div>
+      <div id="throttle" hidden>
+        <button id="slow" title="Cruise at 100 km/h">100</button>
+        <button id="fast" title="Cruise at 1,000 km/h">1,000</button>
+        <button id="maximum" title="Cruise at 6,000 km/h">6,000</button>
+        <button id="brake" title="B · Stop cruise">Brake</button>
+      </div>
+    </div>
+    <div id="hint"></div>
+    <div id="stick"><i></i></div>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <article></article>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

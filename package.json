@@ -1,0 +1,31 @@
+{
+  "name": "vesper",
+  "version": "1.0.0",
+  "description": "Explore a rotating space habitat in Three.js. Ride through Amberwood, sail the Stone Gates and dive beneath Harbour Lake.",
+  "scripts": {
+    "test": "npm run build",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:scenes": "node tests/scenes.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.182.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/three": "^0.182.0",
+    "@types/topojson-client": "^3.1.5",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "private": true,
+  "license": "MIT"
+}

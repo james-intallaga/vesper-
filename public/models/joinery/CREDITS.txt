@@ -1,0 +1,4 @@
+Modular Urban Apartments Facade, James Ray Cock, Poly Haven
+https://polyhaven.com/a/modular_urban_apartments_facade
+CC0 https://polyhaven.com/license
+Five door and window modules extracted from the 1K glTF kit, repacked with the objects texture atlas.

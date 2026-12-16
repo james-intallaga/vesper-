@@ -1,0 +1,7 @@
+## Mount Aurelia terrain
+
+The upper massif uses [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) in Terrarium format. The source area spans the Matterhorn and adjoining Pennine Alps. Data was cropped, subsampled, quantized, rescaled and blended with authored terrain for the trail and river. See [source acknowledgments](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+
+Mapzen. Europe terrain data produced using Copernicus data and information funded by the European Union – EU-DEM layers. SRTM data courtesy of the U.S. Geological Survey.
+
+To regenerate the height field, cache tiles at zoom 12, columns 2133 through 2136 and rows 1456 through 1458, as x-y.png. Run `node alpine-data.mjs /path/to/cache`. The game needs no live terrain service.

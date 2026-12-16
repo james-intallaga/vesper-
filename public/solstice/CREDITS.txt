@@ -1,0 +1,11 @@
+Poly Haven · CC0 · https://polyhaven.com/license
+https://polyhaven.com/a/clay_roof_tiles_02 Amal Kumar
+https://polyhaven.com/a/grey_plaster Rob Tuytel
+https://polyhaven.com/a/grey_roof_tiles Rob Tuytel
+https://polyhaven.com/a/medieval_blocks_02 Rob Tuytel
+https://polyhaven.com/a/patterned_cobblestone Rob Tuytel
+
+City of Brussels / Open Data Brussels · Description of the buildings of the Grand-Place
+https://opendata.brussels.be/explore/assets/description-des-batiments-de-la-grand-place/explore/
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Building heights and sequence adapted into a fictional courtyard. Geometry and lighting are interpretations.

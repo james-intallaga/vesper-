@@ -1,0 +1,20 @@
+Coastal material scans from Poly Haven, provided under CC0.
+https://polyhaven.com/license
+Each material uses the original 1K diffuse and OpenGL normal JPEGs.
+
+Damp Beach Sand by Dimitrios Savva
+https://polyhaven.com/a/damp_beach_sand
+
+River Small Rocks by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/river_small_rocks
+
+Aerial Grass Rock by Rob Tuytel
+https://polyhaven.com/a/aerial_grass_rock
+
+Coast Land Rocks 01 by Rob Tuytel and Rico Cilliers
+https://polyhaven.com/a/coast_land_rocks_01
+
+Coral Ground 02 and Coral Gravel by Rob Tuytel (CC0)
+https://polyhaven.com/a/coral_ground_02
+https://polyhaven.com/a/coral_gravel
+Snow 02 — Poly Haven, CC0, https://polyhaven.com/a/snow_02
